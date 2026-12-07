@@ -32,7 +32,7 @@
   "optionalDependencies": {
     "@influxdata/influxdb-client": "^1.35.0",
     "@influxdata/influxdb-client-apis": "^1.35.0",
-    "influx": "^5.12.0"
+    "influx": "^5.13.0"
   },
   "dependencies": {
     "inspector-metrics": "workspace:^1.23.0"

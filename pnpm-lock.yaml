@@ -142,8 +142,8 @@ importers:
   examples/influxdb-1x:
     dependencies:
       influx:
-        specifier: ^5.12.0
-        version: 5.12.0
+        specifier: ^5.13.0
+        version: 5.13.0
       inspector-influx:
         specifier: workspace:^2.10.0
         version: link:../../packages/inspector-influx
@@ -215,8 +215,8 @@ importers:
         specifier: ^1.35.0
         version: 1.35.0(@influxdata/influxdb-client@1.35.0)
       influx:
-        specifier: ^5.12.0
-        version: 5.12.0
+        specifier: ^5.13.0
+        version: 5.13.0
 
   packages/inspector-metrics:
     optionalDependencies:
@@ -948,8 +948,8 @@ packages:
     resolution: {integrity: sha512-IKXpvIzjnC9XTAUbVBcMfGS0EPaIXtW6v+zr+RRp+hqULEpo0owZax6wyRwPOJbWbzjYspQwusTsfVr0ifh4uQ==}
     engines: {node: '>=0.10.0'}
 
-  influx@5.12.0:
-    resolution: {integrity: sha512-qS3qh7Rt/3/iFUBcDC2wdfxAxgfQKFt9FXKA/PTb7dQD5FIDod9v8LlOxK43Mj71y7umRb9NjkYWw1sk8wfTQQ==}
+  influx@5.13.0:
+    resolution: {integrity: sha512-I7n4l6q0nrDXpdN9OFlIJWY0GuPSqFMdghoagH8mIlkBRnHhzMTjmzq1s2dAnEDxRwJf1JFIp5NG49ZsSht1MQ==}
 
   inherits@2.0.4:
     resolution: {integrity: sha512-k/vGaX4/Yla3WzyMCvTQOXYeIHvqOKtnqBduzTHpzpQZzAskKMhZ2K+EnBiSM9zGSoIFeMpXKxa4dYeZIQqewQ==}
@@ -1956,7 +1956,7 @@ snapshots:
     dependencies:
       safer-buffer: 2.1.2
 
-  influx@5.12.0: {}
+  influx@5.13.0: {}
 
   inherits@2.0.4: {}
 
