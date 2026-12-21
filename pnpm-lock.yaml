@@ -142,8 +142,8 @@ importers:
   examples/influxdb-1x:
     dependencies:
       influx:
-        specifier: ^5.13.0
-        version: 5.13.0
+        specifier: ^5.13.1
+        version: 5.13.1
       inspector-influx:
         specifier: workspace:^2.10.0
         version: link:../../packages/inspector-influx
@@ -215,8 +215,8 @@ importers:
         specifier: ^1.35.0
         version: 1.35.0(@influxdata/influxdb-client@1.35.0)
       influx:
-        specifier: ^5.13.0
-        version: 5.13.0
+        specifier: ^5.13.1
+        version: 5.13.1
 
   packages/inspector-metrics:
     optionalDependencies:
@@ -909,6 +909,7 @@ packages:
   glob@13.0.6:
     resolution: {integrity: sha512-Wjlyrolmm8uDpm/ogGyXZXb1Z+Ca2B8NbJwqBVg0axK9GbBeoS7yGV6vjXnYdGm6X53iehEuxxbyiKp8QmN4Vw==}
     engines: {node: 18 || 20 || >=22}
+    deprecated: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
 
   glob@14.0.4:
     resolution: {integrity: sha512-mMiwNKoJZ4HAIRVJxotO6LsNRReA30gQwP9E2/p94tfLv+jygCNpKDjhhSL6OLY6LE371EZm5EAf7RpYuUqlsw==}
@@ -948,8 +949,8 @@ packages:
     resolution: {integrity: sha512-IKXpvIzjnC9XTAUbVBcMfGS0EPaIXtW6v+zr+RRp+hqULEpo0owZax6wyRwPOJbWbzjYspQwusTsfVr0ifh4uQ==}
     engines: {node: '>=0.10.0'}
 
-  influx@5.13.0:
-    resolution: {integrity: sha512-I7n4l6q0nrDXpdN9OFlIJWY0GuPSqFMdghoagH8mIlkBRnHhzMTjmzq1s2dAnEDxRwJf1JFIp5NG49ZsSht1MQ==}
+  influx@5.13.1:
+    resolution: {integrity: sha512-IUyzwLbj5Vmzor8Lx7CAK05OUCt5nWtkkw1mV3zwddxz7tOcJmdXvkXC/h/Q+RmXdiPgm8nUFnuBZdThVG6fKA==}
 
   inherits@2.0.4:
     resolution: {integrity: sha512-k/vGaX4/Yla3WzyMCvTQOXYeIHvqOKtnqBduzTHpzpQZzAskKMhZ2K+EnBiSM9zGSoIFeMpXKxa4dYeZIQqewQ==}
@@ -1956,7 +1957,7 @@ snapshots:
     dependencies:
       safer-buffer: 2.1.2
 
-  influx@5.13.0: {}
+  influx@5.13.1: {}
 
   inherits@2.0.4: {}
 
